@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Banque Misr</string>
+    <string name="lang_button_text">العربية</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="forgot_text">Forgot Username / Password?</string>
+    <string name="login">Log In</string>
+    <string name="need_help">Need Help? </string>
+    <string name="contact_us">Contact Us</string>
+    <string name="nearest_branch">Nearest Branch or ATM</string>
+    <string name="security_tips">Security Tips</string>
+    <string name="exchange_rate">Exchange Rate</string>
+    <string name="our_products">Our Products</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+</resources>
